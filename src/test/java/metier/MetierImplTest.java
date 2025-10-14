@@ -16,8 +16,8 @@ public class MetierImplTest {
         };
 
         // Création de l'instance de MetierImpl et injection manuelle de la dépendance
-        MetierImpl metier = new MetierImpl();
-        metier.setDao(dao);
+       MetierImpl metier = new MetierImpl();
+        //metier.setDao(dao);
 
         // Vérification que le calcul donne le résultat attendu
         double result = metier.calcul();
